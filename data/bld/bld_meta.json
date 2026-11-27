@@ -1,0 +1,189 @@
+{
+"source": "OpenStreetMap 貢獻者，Geofabrik taiwan-latest.osm.pbf，ODbL",
+"dataDate": "2026-11-07",
+"rawBuildings": 603151,
+"droppedSmallUnder20m2": 15903,
+"droppedOutsideTowns": 87,
+"format": "x,y uint16; w,l uint8(×2 m); angle uint8(×180/256 度); floors uint8; flags uint8 (bit0 估計; bit1-3 種類)",
+"minSaleGroup": 10,
+"classes": [
+"住宅",
+"商業",
+"工業倉儲",
+"公共",
+"其他"
+],
+"counties": {
+"南投縣": {
+"n": 13166,
+"originX": 211861.0,
+"originY": 2596193.0,
+"unit": 2.0,
+"knownFloors": 287,
+"knownPct": 2.2,
+"maxFloors": 24
+},
+"嘉義市": {
+"n": 5070,
+"originX": 188237.0,
+"originY": 2593556.0,
+"unit": 2.0,
+"knownFloors": 950,
+"knownPct": 18.7,
+"maxFloors": 33
+},
+"嘉義縣": {
+"n": 14951,
+"originX": 160591.0,
+"originY": 2569573.0,
+"unit": 2.0,
+"knownFloors": 569,
+"knownPct": 3.8,
+"maxFloors": 18
+},
+"基隆市": {
+"n": 5240,
+"originX": 313889.0,
+"originY": 2773623.0,
+"unit": 2.0,
+"knownFloors": 118,
+"knownPct": 2.3,
+"maxFloors": 33
+},
+"宜蘭縣": {
+"n": 15086,
+"originX": 285758.0,
+"originY": 2690759.0,
+"unit": 2.0,
+"knownFloors": 666,
+"knownPct": 4.4,
+"maxFloors": 24
+},
+"屏東縣": {
+"n": 12947,
+"originX": 183426.0,
+"originY": 2422423.0,
+"unit": 2.0,
+"knownFloors": 399,
+"knownPct": 3.1,
+"maxFloors": 14
+},
+"彰化縣": {
+"n": 52655,
+"originX": 175615.0,
+"originY": 2632146.0,
+"unit": 2.0,
+"knownFloors": 521,
+"knownPct": 1.0,
+"maxFloors": 17
+},
+"新北市": {
+"n": 50715,
+"originX": 278710.0,
+"originY": 2739257.0,
+"unit": 2.0,
+"knownFloors": 11874,
+"knownPct": 23.4,
+"maxFloors": 66
+},
+"新竹市": {
+"n": 6691,
+"originX": 238320.0,
+"originY": 2735441.0,
+"unit": 2.0,
+"knownFloors": 927,
+"knownPct": 13.9,
+"maxFloors": 30
+},
+"新竹縣": {
+"n": 10061,
+"originX": 243493.0,
+"originY": 2703030.0,
+"unit": 2.0,
+"knownFloors": 770,
+"knownPct": 7.7,
+"maxFloors": 33
+},
+"桃園市": {
+"n": 58408,
+"originX": 248705.0,
+"originY": 2724501.0,
+"unit": 2.0,
+"knownFloors": 4678,
+"knownPct": 8.0,
+"maxFloors": 45
+},
+"臺中市": {
+"n": 63594,
+"originX": 196427.0,
+"originY": 2655934.0,
+"unit": 2.0,
+"knownFloors": 17479,
+"knownPct": 27.5,
+"maxFloors": 47
+},
+"臺北市": {
+"n": 75035,
+"originX": 296616.0,
+"originY": 2761797.0,
+"unit": 2.0,
+"knownFloors": 23993,
+"knownPct": 32.0,
+"maxFloors": 101
+},
+"臺南市": {
+"n": 49301,
+"originX": 152122.0,
+"originY": 2533309.0,
+"unit": 2.0,
+"knownFloors": 3640,
+"knownPct": 7.4,
+"maxFloors": 59
+},
+"臺東縣": {
+"n": 9381,
+"originX": 231343.0,
+"originY": 2434028.0,
+"unit": 2.42,
+"knownFloors": 298,
+"knownPct": 3.2,
+"maxFloors": 16
+},
+"花蓮縣": {
+"n": 73129,
+"originX": 259984.0,
+"originY": 2555548.0,
+"unit": 2.09,
+"knownFloors": 1409,
+"knownPct": 1.9,
+"maxFloors": 17
+},
+"苗栗縣": {
+"n": 9290,
+"originX": 212909.0,
+"originY": 2687839.0,
+"unit": 2.0,
+"knownFloors": 443,
+"knownPct": 4.8,
+"maxFloors": 24
+},
+"雲林縣": {
+"n": 18708,
+"originX": 162275.0,
+"originY": 2601038.0,
+"unit": 2.0,
+"knownFloors": 576,
+"knownPct": 3.1,
+"maxFloors": 16
+},
+"高雄市": {
+"n": 33753,
+"originX": 165717.0,
+"originY": 2486700.0,
+"unit": 2.0,
+"knownFloors": 2909,
+"knownPct": 8.6,
+"maxFloors": 85
+}
+}
+}

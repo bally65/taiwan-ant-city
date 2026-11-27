@@ -1,0 +1,36 @@
+{
+ "source": "內政部 全臺灣20公尺網格數值地形模型 DSM（2025）不分幅_台灣",
+ "crs": "EPSG:3826",
+ "county": "苗栗縣",
+ "cellMetres": 200,
+ "cols": 324,
+ "rows": 251,
+ "originX": 211740,
+ "originY": 2737120,
+ "rowOrder": "north-to-south",
+ "value": "block mean of valid source cells, rounded to metres; cells whose centre is outside the county polygon are nodata",
+ "nodata": -32768,
+ "landCells": 45667,
+ "min": -1,
+ "max": 3832,
+ "gridAnchor": "DSM origin, same as terrain_<size>m",
+ "patch": {
+  "what": "新竹縣／苗栗縣交界的內政部 NoData 連通區，取區塊平均之前用 Copernicus GLO-30 補值；cellsFilled20m 是這個縣市切片外接框內補值的 20 m 原始格數（還沒依縣界裁切）",
+  "source": "Copernicus_DSM_COG_10_N24_00_E121_00_DEM.tif",
+  "file": "realestate_lvr/data/terrain/copernicus_glo30/derived/hole_patch_20m.f32",
+  "binSha256": "eec9dff1a3ede867b23d69adb0156a495497fd6e8375cb183152839621dd08d8",
+  "cellsFilled20m": 388141,
+  "seam": {
+   "cells": 66629,
+   "widthMetres": 500,
+   "medianMetres": -0.5,
+   "iqrMetres": 9.94,
+   "q1Metres": -4.83,
+   "q3Metres": 5.11,
+   "maxAbsMetres": 118.86,
+   "meanMetres": 1.27,
+   "sign": "Copernicus minus 內政部"
+  },
+  "attribution": "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved"
+ }
+}

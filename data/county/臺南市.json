@@ -1,0 +1,17 @@
+{
+ "source": "內政部 全臺灣20公尺網格數值地形模型 DSM（2025）不分幅_台灣",
+ "crs": "EPSG:3826",
+ "county": "臺南市",
+ "cellMetres": 200,
+ "cols": 322,
+ "rows": 291,
+ "originX": 150340,
+ "originY": 2590120,
+ "rowOrder": "north-to-south",
+ "value": "block mean of valid source cells, rounded to metres; cells whose centre is outside the county polygon are nodata",
+ "nodata": -32768,
+ "landCells": 56476,
+ "min": -1,
+ "max": 1194,
+ "gridAnchor": "DSM origin, same as terrain_<size>m"
+}

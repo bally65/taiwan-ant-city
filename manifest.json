@@ -1,0 +1,1226 @@
+{
+ "made": "2026-11-26",
+ "files": [
+  {
+   "path": ".nojekyll",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "LICENSES.md",
+   "bytes": 18345,
+   "sha256": "e2cfd84352a37cbff265cfdd3fa9686a0f3364df4e8c032cea1bcd42b4d4ae63"
+  },
+  {
+   "path": "README.md",
+   "bytes": 2549,
+   "sha256": "20c8cbc2e5d58b33338babad7fe01b09b50d484ab695d98d56bf7fccc6fa9c88"
+  },
+  {
+   "path": "build/build_airports.py",
+   "bytes": 9673,
+   "sha256": "75ea3ada890d8786d09b4ae1aebbd701a0ed29c6368300656634484ffa0e444b"
+  },
+  {
+   "path": "build/build_b4a_water.py",
+   "bytes": 12671,
+   "sha256": "6fddd947960ca652cdd93ffb802730898bb46710a70f60097fce8f8f0cb2cc3c"
+  },
+  {
+   "path": "build/build_b4b_sea.py",
+   "bytes": 10954,
+   "sha256": "00c87f412a36984eaccf5ecdf4b30caec624d63ede3a0b18f851d3fe2d232892"
+  },
+  {
+   "path": "build/build_b5a_power.py",
+   "bytes": 7217,
+   "sha256": "a89b0be3553a119cc3f1fbaabf1ee0cd5880a35428c6e8dbbad31ad83aa1a114"
+  },
+  {
+   "path": "build/build_b5b_land.py",
+   "bytes": 6926,
+   "sha256": "8f6decb6bdc1dd41c42a489383b33abda719bc2a3e30340f986fe3cdbc226b45"
+  },
+  {
+   "path": "build/build_b6a.py",
+   "bytes": 9095,
+   "sha256": "aa56950f32317b0bc3b54ebc8eb749bb9c1426f384225ddf4a0ec8ca355ece4c"
+  },
+  {
+   "path": "build/build_b6b.py",
+   "bytes": 20893,
+   "sha256": "605667d2112130f4898b21f6c316b1a7ec577ac91627da6485fb9b2142c917ba"
+  },
+  {
+   "path": "build/build_bidrent.py",
+   "bytes": 7265,
+   "sha256": "6b683ef5312fe86734906f11592261a31d3ee22739b037154909e6055bb3782d"
+  },
+  {
+   "path": "build/build_buildings.py",
+   "bytes": 8196,
+   "sha256": "0cf97cb12392d643e49be406b020b96687993bc510b219dfb84945e104f19e58"
+  },
+  {
+   "path": "build/build_bus.py",
+   "bytes": 16836,
+   "sha256": "d2dcc63959463636ae34fa7939394526f97f5db7772540c89b06acd767562286"
+  },
+  {
+   "path": "build/build_freeway.mjs",
+   "bytes": 14521,
+   "sha256": "4beeab86a6337bd0f6514136b227b70f69952f15a994694790f3c96a8ee5a80c"
+  },
+  {
+   "path": "build/build_freeway3d.py",
+   "bytes": 60814,
+   "sha256": "33e8e500eb392d9e7dceba5281e69297ce666283da8d39274efbefc5bf8afd6c"
+  },
+  {
+   "path": "build/build_gauges.py",
+   "bytes": 12244,
+   "sha256": "368615d9eb0835f1808b2cb1815f2a6ab38d7a9915303393e790a5813044d97e"
+  },
+  {
+   "path": "build/build_geo.py",
+   "bytes": 31665,
+   "sha256": "0868c57b1f6a63aeff02385bf484a0173deea18e2368e149a33676ab19303e69"
+  },
+  {
+   "path": "build/build_hourly_share.py",
+   "bytes": 4719,
+   "sha256": "a2b0105ad3ca41c92d69b7427dcc0744ff431e733e61c06e70744d81de464086"
+  },
+  {
+   "path": "build/build_housing.py",
+   "bytes": 21257,
+   "sha256": "be2528437e620a1e3e8825060e8f70491114aa640407994887efda02e473655f"
+  },
+  {
+   "path": "build/build_metro.py",
+   "bytes": 27068,
+   "sha256": "c43be13e2f33a58b236be4cf7d46aa08adc8bef3173160a4fa7ddc9dad2d0198"
+  },
+  {
+   "path": "build/build_network.mjs",
+   "bytes": 26602,
+   "sha256": "11d362b2d7d9bb38c1c5c1dbf0ff5607376eab3197904b8df895acfaa4710970"
+  },
+  {
+   "path": "build/build_patch.py",
+   "bytes": 12448,
+   "sha256": "fa20965ef4bdca835785cfb26e2158d53d66710454a5428f7ce49d8ff8921e8b"
+  },
+  {
+   "path": "build/build_rail3d.py",
+   "bytes": 30695,
+   "sha256": "394a66d0ade665fc40e235e4e6f331693a88c09628f390c3ca11a5b87441adc9"
+  },
+  {
+   "path": "build/build_rain.py",
+   "bytes": 25153,
+   "sha256": "f44f3d3c3df6f4aeed957ce24d116eba6cee459485eecddcebf6bab841139262"
+  },
+  {
+   "path": "build/build_roads.py",
+   "bytes": 21609,
+   "sha256": "dc46bc736449682f50f526834fbabbcb088d8fe0b962848e51b1caf1d4e1029a"
+  },
+  {
+   "path": "build/build_sky.py",
+   "bytes": 8434,
+   "sha256": "23a8e26bd39799f59db14ada91b350ab72af57f2d6b824088d9f4a086ebb7652"
+  },
+  {
+   "path": "build/build_t20c.py",
+   "bytes": 25652,
+   "sha256": "2754da19da47eb2883bc99f3faa364410432c693b1d6754b1817adb2abea6a9b"
+  },
+  {
+   "path": "build/build_t31.py",
+   "bytes": 32690,
+   "sha256": "97d08ff2bab716cf1e8f0814b0b8d59183880e182322d4ef68baa5c9d90e98fe"
+  },
+  {
+   "path": "build/build_terrain.mjs",
+   "bytes": 8381,
+   "sha256": "7c5e7c6e27888ab082d47f081bd53c1d8d14294a4d8567a5ecc92d874c2458a0"
+  },
+  {
+   "path": "data/airports.json",
+   "bytes": 3498,
+   "sha256": "36bbe15c52bb22325ecb25279d11f1f1e178f1ceb825d228da0e382ba6a3f296"
+  },
+  {
+   "path": "data/bidrent.json",
+   "bytes": 22146,
+   "sha256": "4bcb29bef98ec281d180128256799fab58e885e6bfe7d4622b9c315f6ca01658"
+  },
+  {
+   "path": "data/bld/bld_meta.json",
+   "bytes": 3076,
+   "sha256": "bb0674845a76d918dce9dcc37163e3039b609bfb8703c3cd5751fdbfc84a3d17"
+  },
+  {
+   "path": "data/bld/南投縣.b64.txt",
+   "bytes": 157992,
+   "sha256": "e8212c34a2d5b32e4bfa3959d69dab39c5a1b92d7822308627b9eb15832c60fd"
+  },
+  {
+   "path": "data/bld/嘉義市.b64.txt",
+   "bytes": 60840,
+   "sha256": "791a1fda5d1016f9c0bbc5e7e32eb8d57f89a91d3772b6a9370354765a2cf2e1"
+  },
+  {
+   "path": "data/bld/嘉義縣.b64.txt",
+   "bytes": 179412,
+   "sha256": "9062615a8fbbbb84972bc4212370ef3e3aa09c89c454cf7ca7b3d9f772592224"
+  },
+  {
+   "path": "data/bld/基隆市.b64.txt",
+   "bytes": 62880,
+   "sha256": "b6f15fc8194c7dd29cca362fdcc70bc516ac15e020f46653baef3eca9ab1963e"
+  },
+  {
+   "path": "data/bld/宜蘭縣.b64.txt",
+   "bytes": 181032,
+   "sha256": "1157d2fc03b950522f1fc36232cc082ddf3f2090a58ecb7f1cc83f918b75b668"
+  },
+  {
+   "path": "data/bld/屏東縣.b64.txt",
+   "bytes": 155364,
+   "sha256": "85c5467186ed3d29d08fef8c8965c05f78cb3d2eff9e0d6d0d38260b8e85e99f"
+  },
+  {
+   "path": "data/bld/彰化縣.b64.txt",
+   "bytes": 631860,
+   "sha256": "ba193b9857b9f3854ff7f554e28e43fb4aaf7cac0b82245e753d0302136e18e9"
+  },
+  {
+   "path": "data/bld/新北市.b64.txt",
+   "bytes": 608580,
+   "sha256": "607e33ef9938c75ed9e4439368efeb132c96dfdc72f5da3089c6254550bbe597"
+  },
+  {
+   "path": "data/bld/新竹市.b64.txt",
+   "bytes": 80292,
+   "sha256": "e45e8ae01a07d600fe1590ec1b0841d15bab547814572868806dfa92871563f0"
+  },
+  {
+   "path": "data/bld/新竹縣.b64.txt",
+   "bytes": 120732,
+   "sha256": "1be66330d5a32cca39287e427a4c5703ec79dd12969c054259403febee0ddaa0"
+  },
+  {
+   "path": "data/bld/桃園市.b64.txt",
+   "bytes": 700896,
+   "sha256": "4775f9e37aca80307a3c86c166142dc29156c5230357cdcffaa05a70e2ba7d62"
+  },
+  {
+   "path": "data/bld/臺中市.b64.txt",
+   "bytes": 763128,
+   "sha256": "77e896118242a760b8956d72c0b90cb249c17d4f0be9c9ba44802ddb58cf2151"
+  },
+  {
+   "path": "data/bld/臺北市.b64.txt",
+   "bytes": 900420,
+   "sha256": "473a68750a0bd0ce5f89fc76177b4ea3ff968012972f0553921197ac058e977a"
+  },
+  {
+   "path": "data/bld/臺南市.b64.txt",
+   "bytes": 591612,
+   "sha256": "dc41ac60a25c2b580fd1522f93dda67cf9e85ad0059025b79d1094844ca7a3aa"
+  },
+  {
+   "path": "data/bld/臺東縣.b64.txt",
+   "bytes": 112572,
+   "sha256": "03572889573b7bb408aab6bcbc7c36315c5298fb622490c77b7cddbfb1b7b6c4"
+  },
+  {
+   "path": "data/bld/花蓮縣.b64.txt",
+   "bytes": 877548,
+   "sha256": "4ed66d8c682a2b6dce745f98e270a498eb912d17915f1ed1637d364b61d621d3"
+  },
+  {
+   "path": "data/bld/苗栗縣.b64.txt",
+   "bytes": 111480,
+   "sha256": "a60af4853dd6aa185983e2a23da295b4501813acd46de52a85e657912c1f2088"
+  },
+  {
+   "path": "data/bld/雲林縣.b64.txt",
+   "bytes": 224496,
+   "sha256": "bb5c77204b2385181d0165291ba61965d6f21807b7900ac009a11063dcaa7bac"
+  },
+  {
+   "path": "data/bld/高雄市.b64.txt",
+   "bytes": 405036,
+   "sha256": "a6613b9c3b76568a3885a7ddf7f44041c2d72e5efdc0bef387e85587d885b406"
+  },
+  {
+   "path": "data/bus/index.json",
+   "bytes": 3805,
+   "sha256": "9eeb4ccf6ed9772e762295158411ebb5875e5652ca01da5def9a9d1f084f21a6"
+  },
+  {
+   "path": "data/bus/南投縣.json",
+   "bytes": 66725,
+   "sha256": "f5d0d266a4d80ab3496ce5f79f4c42468478251422a981d7eaed3ac12627f7e5"
+  },
+  {
+   "path": "data/bus/嘉義市.json",
+   "bytes": 30623,
+   "sha256": "1f9b4e651dc7133a968622928149a09166a9849318107b25885bf52af7e04bc0"
+  },
+  {
+   "path": "data/bus/嘉義縣.json",
+   "bytes": 80343,
+   "sha256": "7adb4806d78391b2587c249eb17e2985bde38e18350c5383f6e3147ab8cb41d7"
+  },
+  {
+   "path": "data/bus/基隆市.json",
+   "bytes": 39903,
+   "sha256": "527d02558a8b238fb3be9c08d65081f303d5052fbfe6d0a2a86b4906293e80f4"
+  },
+  {
+   "path": "data/bus/宜蘭縣.json",
+   "bytes": 77954,
+   "sha256": "3eb237308d660ae6d0882e112a3a557822b15a97782544dcc1e68def14de0a94"
+  },
+  {
+   "path": "data/bus/屏東縣.json",
+   "bytes": 40363,
+   "sha256": "3600ce34b469c9a32e7618918db84fd3f063ea5b7d5557186d73a035f69e39d0"
+  },
+  {
+   "path": "data/bus/彰化縣.json",
+   "bytes": 41374,
+   "sha256": "a22934315eac142e5b8427e844cae9daac3ecd61ef93e55eadb1bc7cf511f5b6"
+  },
+  {
+   "path": "data/bus/新北市.json",
+   "bytes": 366271,
+   "sha256": "b6a7974d77901e6ca6ce40fa9287cdb4c046452385fc0b1c88af63623493ac58"
+  },
+  {
+   "path": "data/bus/新竹市.json",
+   "bytes": 66722,
+   "sha256": "af481c4429ba1ddab669ffb75c2779565824fbd4bc3f5091829565f2b2eca1bb"
+  },
+  {
+   "path": "data/bus/新竹縣.json",
+   "bytes": 137219,
+   "sha256": "8a213962ef73e297cbdefec439854328dbc6fb07e95abf7a2e071ac4bfc9ca59"
+  },
+  {
+   "path": "data/bus/桃園市.json",
+   "bytes": 234129,
+   "sha256": "f1f82a644c7d2c3fc0f243ef1d144f43279147e5aeb49ea97733c79c0407db91"
+  },
+  {
+   "path": "data/bus/臺中市.json",
+   "bytes": 456940,
+   "sha256": "f4d50e0298a34d75334680119330a355825efbe1ad5ffb6d551f2a1baef16bda"
+  },
+  {
+   "path": "data/bus/臺北市.json",
+   "bytes": 343469,
+   "sha256": "a29262f346a9ee4909424b0d5bb4fb72e5b8be4b81f5cf9579bf65642d18a756"
+  },
+  {
+   "path": "data/bus/臺南市.json",
+   "bytes": 237950,
+   "sha256": "6bf6c4784aaec80816aeaa32f4fb80a8304e00efc8ed23e96829fb438eaf33ad"
+  },
+  {
+   "path": "data/bus/臺東縣.json",
+   "bytes": 32021,
+   "sha256": "2858688ba89d502197e5dca5a230c0d1f530d2ca6c6baec69595f642481bffcb"
+  },
+  {
+   "path": "data/bus/花蓮縣.json",
+   "bytes": 32323,
+   "sha256": "c340f6007b752637197460b7b8622c5da1e803fc54032fbe902839606ce41384"
+  },
+  {
+   "path": "data/bus/苗栗縣.json",
+   "bytes": 81365,
+   "sha256": "8b1c7b8b000d6b3b0a665ac37036b7890abbe459968d7abeef4f5b36cbae12c1"
+  },
+  {
+   "path": "data/bus/雲林縣.json",
+   "bytes": 26568,
+   "sha256": "31b229fe006c48838a36459c484ad3cb6bca0221666ac5d3eeed2ab9067394ba"
+  },
+  {
+   "path": "data/bus/高雄市.json",
+   "bytes": 237081,
+   "sha256": "92c7ae2d22d2cb01eade713d83cb430770918d5f50bd148b767c31ab9cd19cd3"
+  },
+  {
+   "path": "data/counties.json",
+   "bytes": 163811,
+   "sha256": "9b8145368e486174462e2238d3e63ce5732806964bc9b2aba4f05d6b4c7b2ae8"
+  },
+  {
+   "path": "data/county/南投縣.b64.txt",
+   "bytes": 447804,
+   "sha256": "77c806c27577e6b76acbbe240b234e1055312e173f19dc1d74794f4f9be91b51"
+  },
+  {
+   "path": "data/county/南投縣.json",
+   "bytes": 510,
+   "sha256": "4e0546d7b5f692b7bf3e81b4f291602b52cb9054f0f20aa0f764fad60f0ba8ef"
+  },
+  {
+   "path": "data/county/嘉義市.b64.txt",
+   "bytes": 177888,
+   "sha256": "77ba0c3fbce0012f87ed4d9502d2fa3ed68ce9de089720338767199ffc3ce406"
+  },
+  {
+   "path": "data/county/嘉義市.json",
+   "bytes": 507,
+   "sha256": "026fc693d2019bca311739db2e2936ed64e59671680f60bc2800d63fe0bb5687"
+  },
+  {
+   "path": "data/county/嘉義縣.b64.txt",
+   "bytes": 267176,
+   "sha256": "a1185f829abc3099616c02a8757eaa2f65ec1eac8251c3038368a1ec269db322"
+  },
+  {
+   "path": "data/county/嘉義縣.json",
+   "bytes": 509,
+   "sha256": "13c3c69f12fd5bb31acce8524c886df9118b2466d7690116e5d2c1c12678e85f"
+  },
+  {
+   "path": "data/county/基隆市.b64.txt",
+   "bytes": 482752,
+   "sha256": "afcba0bf8aa3ae5103933458f267ff51b8d65ba09043b862e03c8cd360d6d3ff"
+  },
+  {
+   "path": "data/county/基隆市.json",
+   "bytes": 507,
+   "sha256": "6eed844af932d5defa75cdba2740f2ea82cc1558f637d0f0edb60745c070fa9c"
+  },
+  {
+   "path": "data/county/宜蘭縣.b64.txt",
+   "bytes": 327740,
+   "sha256": "beebe02c6ba6f4e262001f5c563a4f40c7f981bf66ea5677f6317ecc46e03536"
+  },
+  {
+   "path": "data/county/宜蘭縣.json",
+   "bytes": 508,
+   "sha256": "a13ea9fac85ba1c2141c0a84123ea564d191dcd12eaf3143c829aa7031e16e05"
+  },
+  {
+   "path": "data/county/屏東縣.b64.txt",
+   "bytes": 415020,
+   "sha256": "e2b88b97b1eb187152b076e6bedc3e58353d9d10d5477e7eeafd71da04390070"
+  },
+  {
+   "path": "data/county/屏東縣.json",
+   "bytes": 509,
+   "sha256": "464bec715be008c7871371d6c9d01024f606d0fa145cf3874b60339afc941964"
+  },
+  {
+   "path": "data/county/彰化縣.b64.txt",
+   "bytes": 587800,
+   "sha256": "1a5e30b7876322db08c1c0871ad9efca051dbed657f18eb016f8b63d8205225d"
+  },
+  {
+   "path": "data/county/彰化縣.json",
+   "bytes": 509,
+   "sha256": "ecf27d7c68cd4aa12988831c842a2042509bfdecd832e3d86df0cdbd6e39bf04"
+  },
+  {
+   "path": "data/county/新北市.b64.txt",
+   "bytes": 337748,
+   "sha256": "b7a24e36a43c27b26da993617953e118aacdad00c129719e2330db4bd5860497"
+  },
+  {
+   "path": "data/county/新北市.json",
+   "bytes": 509,
+   "sha256": "f91e41f71f3be2509ec0dd34e2be8c1704981974a3fd1c5ec5935d86e7ba6aff"
+  },
+  {
+   "path": "data/county/新竹市.b64.txt",
+   "bytes": 420248,
+   "sha256": "a1f5624848762be0cb6d330aa097498d80865ea3516be39f4ffca2edc6c912c1"
+  },
+  {
+   "path": "data/county/新竹市.json",
+   "bytes": 507,
+   "sha256": "accfdc786327d84f373ec95d289c099ce91287ebe91b360e3c54c893789baba8"
+  },
+  {
+   "path": "data/county/新竹縣.b64.txt",
+   "bytes": 753088,
+   "sha256": "3f150a57643f4187da58a56d9ce9a877cd014241352228bed0cfed588825f1f8"
+  },
+  {
+   "path": "data/county/新竹縣.json",
+   "bytes": 1451,
+   "sha256": "f748da88bc8228b300889000a318b81f8a0c29ffce66dcc64031b610dea92544"
+  },
+  {
+   "path": "data/county/桃園市.b64.txt",
+   "bytes": 798096,
+   "sha256": "148fb00e909485eda223498699aba4c7c5658e8c95519599e458cb79bdfaf492"
+  },
+  {
+   "path": "data/county/桃園市.json",
+   "bytes": 510,
+   "sha256": "374682ec4984ce0907436109ca76f3a9cc671b49c7193d21b52297ed7d2ed0d0"
+  },
+  {
+   "path": "data/county/臺中市.b64.txt",
+   "bytes": 329280,
+   "sha256": "b843ccce492a84b5034f571380074d00fcdea3a21350ddb1ba3bf9e390fe823f"
+  },
+  {
+   "path": "data/county/臺中市.json",
+   "bytes": 509,
+   "sha256": "3c460dd4ced16bf77ff2357ec84fc7697b9fafc23455d7ea5162566b49767584"
+  },
+  {
+   "path": "data/county/臺北市.b64.txt",
+   "bytes": 431496,
+   "sha256": "3647026a9cc5c0e52089660b68f676dee1ed3d3201d218e351655f9f165e1b00"
+  },
+  {
+   "path": "data/county/臺北市.json",
+   "bytes": 508,
+   "sha256": "a343d889778e5b9f879f9bd7493d38b87e500a595d43a66659dcd98ddde816c2"
+  },
+  {
+   "path": "data/county/臺南市.b64.txt",
+   "bytes": 249872,
+   "sha256": "00fb0b1e48d976a8654804e7cc79c972c3b32d91eac8f9ce1dca1edbb75b4ba7"
+  },
+  {
+   "path": "data/county/臺南市.json",
+   "bytes": 509,
+   "sha256": "3bb3c0596fb312036c6c9d76f059bea66eb73bb595537974de414f99527ec294"
+  },
+  {
+   "path": "data/county/臺東縣.b64.txt",
+   "bytes": 1003848,
+   "sha256": "4dbb0dbae35f7428672ada6f002994dd527c9fada85abc1c314a65052fff75ae"
+  },
+  {
+   "path": "data/county/臺東縣.json",
+   "bytes": 508,
+   "sha256": "6a00b458ea6b394a1b00e6d7f52099b7c1024163142ce08a994a2b05b0027f82"
+  },
+  {
+   "path": "data/county/花蓮縣.b64.txt",
+   "bytes": 750120,
+   "sha256": "b026afaabb519514d759d86908fce64b8a46ff3136ad7d614f174b085fdbbc41"
+  },
+  {
+   "path": "data/county/花蓮縣.json",
+   "bytes": 509,
+   "sha256": "f2d1d906a08f3d7bf57d1a0df918f6e177345bcd0c1628924fe213a9b1401fa3"
+  },
+  {
+   "path": "data/county/苗栗縣.b64.txt",
+   "bytes": 216864,
+   "sha256": "bd82886ab44b77c3ce0fd73268f870e2f03a2a5512e59514097b7615b7050c4d"
+  },
+  {
+   "path": "data/county/苗栗縣.json",
+   "bytes": 1450,
+   "sha256": "818530f951a3d3e0395896cb74ef79aa6fdd8b0b0115fb53e1ee15b93fc162db"
+  },
+  {
+   "path": "data/county/雲林縣.b64.txt",
+   "bytes": 685444,
+   "sha256": "bb52b39085212af729877019fef7a67b5c94c83e9d4efaabb649ab8f028db6df"
+  },
+  {
+   "path": "data/county/雲林縣.json",
+   "bytes": 510,
+   "sha256": "73806c21845e3f238158731971b0c9732be111ba5ae3f403d09a246239940f1e"
+  },
+  {
+   "path": "data/county/高雄市.b64.txt",
+   "bytes": 663040,
+   "sha256": "a87a1ef5f90841e8b7911de4227bb5264b75a5bb12c3d9ec85f0c932ad05e85e"
+  },
+  {
+   "path": "data/county/高雄市.json",
+   "bytes": 509,
+   "sha256": "fbf3381b2e4a10bf3419015f16aa602631ae2563bc896756247ebd563b2e2f87"
+  },
+  {
+   "path": "data/fw3d/ch.json",
+   "bytes": 44942,
+   "sha256": "0c137be76f9bd1957db7e05227cb6a05b05d74b77e94347abae5953b92cffb80"
+  },
+  {
+   "path": "data/fw3d/cy.json",
+   "bytes": 35426,
+   "sha256": "a1dca2300ec5ff23004138c757c7165b3d43fce07922f34ef182898dceaa69e0"
+  },
+  {
+   "path": "data/fw3d/cycity.json",
+   "bytes": 15780,
+   "sha256": "f97d3522d690ba72b9277b24baded7f0313871f1298e27bbdc207ad9073e424c"
+  },
+  {
+   "path": "data/fw3d/hc.json",
+   "bytes": 40251,
+   "sha256": "acf007996032bb32ee227f302e71adb01d7967b15b947ef7263d05197603e608"
+  },
+  {
+   "path": "data/fw3d/hccity.json",
+   "bytes": 26591,
+   "sha256": "40965406c050d4cd593a2044e288ffa752f2d9517619cba829da4111a14999cc"
+  },
+  {
+   "path": "data/fw3d/il.json",
+   "bytes": 29623,
+   "sha256": "e2ffb586044a454b4cfde1d2b0cd096d4873688e1bb8ebf10d28328e4ee12bab"
+  },
+  {
+   "path": "data/fw3d/index.json",
+   "bytes": 14279,
+   "sha256": "990474162c4d5e71631f26a4d56e4ed1a23333078dc3c3d01247c4ef203a9caa"
+  },
+  {
+   "path": "data/fw3d/kl.json",
+   "bytes": 17634,
+   "sha256": "ef872b3d15f5eaa18b76c6f31174e6659e3a204d23a1e02cc45eb5611d27e6e2"
+  },
+  {
+   "path": "data/fw3d/ks.json",
+   "bytes": 56231,
+   "sha256": "0faa25d218a32ed9b696c66725094f290632b34154e9dd6bf78874051852e1d0"
+  },
+  {
+   "path": "data/fw3d/ml.json",
+   "bytes": 47764,
+   "sha256": "1b84b54422d321f234526df634f7c6ac240f22b03a3fd571e6d9863748d99dd5"
+  },
+  {
+   "path": "data/fw3d/nt.json",
+   "bytes": 43354,
+   "sha256": "42c5e93cd4c5e807d2ebd8f3fe49af951223ad1003431a13e9c9d4587d703c93"
+  },
+  {
+   "path": "data/fw3d/ntpc.json",
+   "bytes": 115389,
+   "sha256": "d9e4bc0b8def5798899b3d5d5fa11cb2decaf19025571387375e3e518b80150c"
+  },
+  {
+   "path": "data/fw3d/pt.json",
+   "bytes": 37282,
+   "sha256": "a04d6533f9caf9d641a5161557878835c4177117621d659431827f2a292808f2"
+  },
+  {
+   "path": "data/fw3d/tc.json",
+   "bytes": 103212,
+   "sha256": "83749dcb06c71a5fd34d9844f967ab6cfdb5c8cb30befbd2ff2763c696d5ce4f"
+  },
+  {
+   "path": "data/fw3d/tn.json",
+   "bytes": 76686,
+   "sha256": "7805e0a8798bc06e1859aa0f41ae5b7edf3783b4fda252cd3039a3e18e507b71"
+  },
+  {
+   "path": "data/fw3d/tpe.json",
+   "bytes": 47909,
+   "sha256": "5ea905f40977ab350e3acbc3b888e0e9fe044c17d28076864dfa3527eb5541d6"
+  },
+  {
+   "path": "data/fw3d/ty.json",
+   "bytes": 75696,
+   "sha256": "89a8133622fcd68c82fb2edf48a46844c3ca467fc76b6c85b9c4db86d5cc04ee"
+  },
+  {
+   "path": "data/fw3d/yl.json",
+   "bytes": 34939,
+   "sha256": "5c09d8a2fbad50a5dc78a70325ec27bd55c765dd8f5fe10919b451a09ccc436e"
+  },
+  {
+   "path": "data/hourly_share.json",
+   "bytes": 2213,
+   "sha256": "285cdfeb20f20faa8f47a85f6f7bc21a8e4c104fd3d8723f63c463b143ad18f8"
+  },
+  {
+   "path": "data/housing.json",
+   "bytes": 980610,
+   "sha256": "633b1458070fc7fdc4cebcdd9071674944814c5e0b017c2343235e3ebca039b8"
+  },
+  {
+   "path": "data/lines.json",
+   "bytes": 116916,
+   "sha256": "8d33dba1b266fa2008b98d391f644903eb73ca78c8e3d1b49354e151ffb034eb"
+  },
+  {
+   "path": "data/metro/metro.json",
+   "bytes": 124633,
+   "sha256": "c5a075198cd0d5696def85e22440cb22aabb8daa20138f42035ac4d4b751fbf9"
+  },
+  {
+   "path": "data/metro/od.json",
+   "bytes": 84179,
+   "sha256": "efe9f74d6151ec0630e320c3bfdb3c9630b346c433bf0bce8a64a950f46a54ff"
+  },
+  {
+   "path": "data/metro/towns.json",
+   "bytes": 11178,
+   "sha256": "f15cc18cc626abc44694519dd0051236c6157abb2f510b66a75adb3e7737b02e"
+  },
+  {
+   "path": "data/network.json",
+   "bytes": 572740,
+   "sha256": "48d980f66105647744b318d67f87c5653845a9050b4db35b931c6467a824af85"
+  },
+  {
+   "path": "data/od.json",
+   "bytes": 736561,
+   "sha256": "36e259fca3953b7af297480c1237606af6d0131ed5cd29279ad1f573898f9cd6"
+  },
+  {
+   "path": "data/rail3d.json",
+   "bytes": 119085,
+   "sha256": "9ed99e14408be25b73c764bbfe92c8f3309194f38528e1875f745e5e83019c80"
+  },
+  {
+   "path": "data/rain/clouds/20261116T0220.jpg",
+   "bytes": 100348,
+   "sha256": "4f8e421ae26fd748a58d08fc34dad491cef77c909acd315de127904370768d71"
+  },
+  {
+   "path": "data/rain/frames/20261116T0240.json",
+   "bytes": 130162,
+   "sha256": "56610afb8795d9c7be7b2f1348a3836a31328280037906e96c3ad760c1b4b790"
+  },
+  {
+   "path": "data/rain/frames/20261116T0250.json",
+   "bytes": 130163,
+   "sha256": "219377dd609cf3f1f1a1a0234b2ba01d9c5a84f9f59977271cc3ba182a2d91dd"
+  },
+  {
+   "path": "data/rain/gauges_demo.json",
+   "bytes": 160336,
+   "sha256": "c80290e95bd17e7ae73c76ad0fd0bf397c47767d90d89ce4464286e1d31d4514"
+  },
+  {
+   "path": "data/rain/grid.json",
+   "bytes": 51679,
+   "sha256": "33b227b84df73d5842608fbad1c929e46d039e3f99d517703d41bb3b2b5a0db6"
+  },
+  {
+   "path": "data/rain/index.json",
+   "bytes": 3134,
+   "sha256": "b3d6d87810ae5e0ac36fcf587bcff64d60393c7dd6e747c10fb7324fbeda834c"
+  },
+  {
+   "path": "data/roads.json",
+   "bytes": 498830,
+   "sha256": "0fa334276a07f5624899a9883724f6ee64022a023407898b350c72c07698b98f"
+  },
+  {
+   "path": "data/roads/ic.json",
+   "bytes": 220456,
+   "sha256": "816437524bb63a816396ecdc3d53ce5289d1a14404ea5b06d463575087d8f1a9"
+  },
+  {
+   "path": "data/roads/南投縣.json",
+   "bytes": 85568,
+   "sha256": "19680623bd3d6eb320ff47c4fcb9c02fe91be796b0a41160cb9c72f77555474f"
+  },
+  {
+   "path": "data/roads/嘉義市.json",
+   "bytes": 13446,
+   "sha256": "4e9d895ea7003b2938bef84caecacc7b0efad40518d3068e90715123cd0317cb"
+  },
+  {
+   "path": "data/roads/嘉義縣.json",
+   "bytes": 105315,
+   "sha256": "31ede0101f108f95c3851dc536cfff7e438d0c18c5854d4d6ec035d2230880ff"
+  },
+  {
+   "path": "data/roads/基隆市.json",
+   "bytes": 17802,
+   "sha256": "4d8f6c7d16c91fc5cd674ec8c279928881797ff33888069b8dff8e85ecfa4a35"
+  },
+  {
+   "path": "data/roads/宜蘭縣.json",
+   "bytes": 57729,
+   "sha256": "eb49d3f1d711e75954fc57526d18c8c9be961704727c112f86ba6f799a074b32"
+  },
+  {
+   "path": "data/roads/屏東縣.json",
+   "bytes": 71822,
+   "sha256": "637d8c160da55ee876ee84c940c915987b4bb993f183b362c6457a8d1c9afd35"
+  },
+  {
+   "path": "data/roads/彰化縣.json",
+   "bytes": 100618,
+   "sha256": "4fff9b09366984de13f5e73282c6b71fe22527674e26466afd69c8215003700e"
+  },
+  {
+   "path": "data/roads/新北市.json",
+   "bytes": 162901,
+   "sha256": "ea11daf5442857a00a52361062428915dc5e1435ce945246042b63069106e017"
+  },
+  {
+   "path": "data/roads/新竹市.json",
+   "bytes": 26904,
+   "sha256": "3163c9ae87847620f5bd3f8a0ca360d302c303033074f3b03e8c88e953709265"
+  },
+  {
+   "path": "data/roads/新竹縣.json",
+   "bytes": 70584,
+   "sha256": "290ba7b5b1a02c0f86fb2207b461ffded650feb95a4887ddce5e08842a3728dc"
+  },
+  {
+   "path": "data/roads/桃園市.json",
+   "bytes": 110347,
+   "sha256": "2171a700b5472493d033ccffea8d47dd4dedfc687beec4d4a9cc9a37f5954c30"
+  },
+  {
+   "path": "data/roads/臺中市.json",
+   "bytes": 166618,
+   "sha256": "410e5d17782c95f2e12c87bf636021379707ed235eda6be1e764bdc49e3961f0"
+  },
+  {
+   "path": "data/roads/臺北市.json",
+   "bytes": 90474,
+   "sha256": "468ea81645331a3fea8176367d62fca0aa15f45436a5962f38fd119378e20fd9"
+  },
+  {
+   "path": "data/roads/臺南市.json",
+   "bytes": 145102,
+   "sha256": "81fa98a2d77b1cb963584f02844a86c75ec1075c5d90e1baa94afde4116730e8"
+  },
+  {
+   "path": "data/roads/臺東縣.json",
+   "bytes": 51488,
+   "sha256": "908874bf662a41232182a47e541d414e598fed758e8fb823eaf12ec5a8b740f7"
+  },
+  {
+   "path": "data/roads/花蓮縣.json",
+   "bytes": 49393,
+   "sha256": "d23add66add374ed327370672bbeeef59ff4b8fd6c69cabae5a013fffb0e63a4"
+  },
+  {
+   "path": "data/roads/苗栗縣.json",
+   "bytes": 103390,
+   "sha256": "46583f37b51bbb6f751f2dd48a41c67fc35217e1d19bc232197fb19f7fa77297"
+  },
+  {
+   "path": "data/roads/雲林縣.json",
+   "bytes": 88015,
+   "sha256": "87cc78221d1f1550d1a8f3ca5238a3640312797956276ec58dc6b33a714caedf"
+  },
+  {
+   "path": "data/roads/高雄市.json",
+   "bytes": 114518,
+   "sha256": "9891cae61cba5a15c158a7245e997b7ca10ab4cd89e7dd24e542e4040f5e4f27"
+  },
+  {
+   "path": "data/sky.json",
+   "bytes": 114637,
+   "sha256": "fe096fc5be11ce6812647660f7cbde96111f1b515dfcaafa59a66c7f3d11dc39"
+  },
+  {
+   "path": "data/t20c/hubs.json",
+   "bytes": 40640,
+   "sha256": "2f2cdbc3621a5aaed4ef26e6d603ab22aab430d4aa2893c049f45adb746a61b7"
+  },
+  {
+   "path": "data/t20c/landmarks.json",
+   "bytes": 10672,
+   "sha256": "0126da0a0bccb4ec5c44dead9e33ba313f05027c95143bf9921c0790e64130e8"
+  },
+  {
+   "path": "data/t20c/water.json",
+   "bytes": 297644,
+   "sha256": "b3728d0ab902ced53c373476dfb8b0c3fd713fba6bbdfa2e8b5dc75be0e9878c"
+  },
+  {
+   "path": "data/t21/catchments.json",
+   "bytes": 78662,
+   "sha256": "fd982d2b35f81497045acaae25345b3ac2a02a2aaf5083f44b8019111fae7a70"
+  },
+  {
+   "path": "data/t21/sea.json",
+   "bytes": 85689,
+   "sha256": "981ac5dc7401634b9ea9e6e5ea06cec97fe1140a93c9e2773ad5546ceb08eec7"
+  },
+  {
+   "path": "data/t23/wind.json",
+   "bytes": 51768,
+   "sha256": "4f7ac970fa544d61d5be5eb0f01132ea20716bf85f6bc1eeb157df9a970a27a8"
+  },
+  {
+   "path": "data/t24/hazard.json",
+   "bytes": 277601,
+   "sha256": "c308d6b99379556c331fa4d5d494eafdcc30a31f7a406daa015b3cbeb4909aa7"
+  },
+  {
+   "path": "data/t25/cover.json",
+   "bytes": 144130,
+   "sha256": "3f6c59cf33952366de8559419bb6027f9f97715d3065be33c93dca09c223c978"
+  },
+  {
+   "path": "data/t25/landuse.json",
+   "bytes": 80148,
+   "sha256": "1c55b4bced7c398e747a4124e3e8c6f6f447b1f253e2046352b440652303c4ff"
+  },
+  {
+   "path": "data/t26/county.json",
+   "bytes": 3522,
+   "sha256": "7d2790c288e31ea6ee15e3a01872e57ff213164127763ea175b759ea814bf688"
+  },
+  {
+   "path": "data/t26/town.json",
+   "bytes": 119868,
+   "sha256": "de9165c1a2ce1219661ca623590f17f989d13a04d32e754699efe8fe5ad1d273"
+  },
+  {
+   "path": "data/t27/day_night.json",
+   "bytes": 30985,
+   "sha256": "bcfadd15aff33d2556400c18bfd9f8e16efed42289f3675f4b2c61f7c7038009"
+  },
+  {
+   "path": "data/t28/ports.json",
+   "bytes": 5041,
+   "sha256": "c1054f47e5e7b9ca0c5e04f6edff2c013bc20faf3ccbbf6b1c96957c4c37637a"
+  },
+  {
+   "path": "data/t28/sea.json",
+   "bytes": 25327,
+   "sha256": "08ec6caca40c38014377110e4134c93e3ac0f6846625ea9ae43e3b94aa718c90"
+  },
+  {
+   "path": "data/t28/tide/11006.json",
+   "bytes": 7106,
+   "sha256": "10b451a82b5c48d1a5e058b858a6285afca17a438f2b698f899cec53c00fe841"
+  },
+  {
+   "path": "data/t28/tide/1102.json",
+   "bytes": 7105,
+   "sha256": "59fbdbddc28227d6dce3e32a9c934169a939cc973f9ec06b49c4e4267335d1fa"
+  },
+  {
+   "path": "data/t28/tide/1116.json",
+   "bytes": 7105,
+   "sha256": "534cc194005ada1bf90362705fe2e55d030f961134b3a271c837b359226b27b7"
+  },
+  {
+   "path": "data/t28/tide/112.json",
+   "bytes": 7104,
+   "sha256": "a9b268f13872efc0b50889a818100bd12b21389f4ea0ecb0239aded406230035"
+  },
+  {
+   "path": "data/t28/tide/113.json",
+   "bytes": 7104,
+   "sha256": "6cc692958aa001f0b93302d256ddca6ab8de25ed54673803213037756117f9bc"
+  },
+  {
+   "path": "data/t28/tide/1156.json",
+   "bytes": 7105,
+   "sha256": "39bb9906882b936dcf2120a8420ec7624a653057148ef109347f8a4fb2b003c0"
+  },
+  {
+   "path": "data/t28/tide/1166.json",
+   "bytes": 7105,
+   "sha256": "a346ea47770637de6682d1630ab69ecd29d4960d8b9fb455165a14a06efc94c6"
+  },
+  {
+   "path": "data/t28/tide/1176.json",
+   "bytes": 7105,
+   "sha256": "bf1ced9b831b2923684aea793bc328ba1dd7b6c5b432a49ca4d11fc9306ecaa1"
+  },
+  {
+   "path": "data/t28/tide/1186.json",
+   "bytes": 6640,
+   "sha256": "5b9bb87433754adfeb50c6f739471ac1d826c246e27341dfdee6db56d7ee27f2"
+  },
+  {
+   "path": "data/t28/tide/1196.json",
+   "bytes": 6530,
+   "sha256": "80fe12146d37d1d8e62d8d31f2e1ebe2089edf719acfb6ba1ee7ab5c4cd69679"
+  },
+  {
+   "path": "data/t28/tide/1206.json",
+   "bytes": 7105,
+   "sha256": "9d8b768dd167b29e9cc9cc3c2625038cba5ea7677998a7ad3494afc78363daf3"
+  },
+  {
+   "path": "data/t28/tide/1226.json",
+   "bytes": 6800,
+   "sha256": "80c6af5460490091a23b20e8650c289d02faf0b1ef5a2dac3bea936b6abc96f9"
+  },
+  {
+   "path": "data/t28/tide/1236.json",
+   "bytes": 7040,
+   "sha256": "d304b5995d406ffff1efd374d51c6c4284b7978bff7dc84de405e8234b5eefcf"
+  },
+  {
+   "path": "data/t28/tide/1246.json",
+   "bytes": 6980,
+   "sha256": "722175fa692f736f538870872db6fde94303b15f9845ea6727b442363e723950"
+  },
+  {
+   "path": "data/t28/tide/12540.json",
+   "bytes": 7101,
+   "sha256": "31c3f682c1215c068dd896390e8e7f11534e80d8c17c06be0faa6b33df9262a8"
+  },
+  {
+   "path": "data/t28/tide/1256.json",
+   "bytes": 7110,
+   "sha256": "f589f927a58a814db10c5576951ea36ea9fbb7e9947e27a01b22dc71571e7029"
+  },
+  {
+   "path": "data/t28/tide/1276.json",
+   "bytes": 7110,
+   "sha256": "ef2cf7b53c29c13c3cea8aefb715386c2e864f2154628641494f7c8e259a31b0"
+  },
+  {
+   "path": "data/t28/tide/1366.json",
+   "bytes": 7105,
+   "sha256": "32fbf7c92268e0160cd7cf6b0080f02ab8ecac27351110cc08ad24f937d20a37"
+  },
+  {
+   "path": "data/t28/tide/1386.json",
+   "bytes": 6660,
+   "sha256": "50e24d79ca69c4ee756276a31d5536c19d1b20eac787a53434f1a71990b78e40"
+  },
+  {
+   "path": "data/t28/tide/1396.json",
+   "bytes": 7110,
+   "sha256": "256e637938dd388841f493596679b3bf1242b3976fa4e552a329434078ba0ba8"
+  },
+  {
+   "path": "data/t28/tide/1436.json",
+   "bytes": 7105,
+   "sha256": "1bbc0d67c95ab958f220a4a3dd0da5aa3a43135bce8b65375697944923559e4a"
+  },
+  {
+   "path": "data/t28/tide/1456.json",
+   "bytes": 7105,
+   "sha256": "7b27e489cacd2e019d4e1a645be868aacef2ef361a1d00799a41a7f7776dfe2d"
+  },
+  {
+   "path": "data/t28/tide/1486.json",
+   "bytes": 6420,
+   "sha256": "0bc6db9251e022588c3ee0d83cebdd5629fb5e775d42cf3538824b1923624300"
+  },
+  {
+   "path": "data/t28/tide/1496.json",
+   "bytes": 6110,
+   "sha256": "e697e86bd80fc1f062b9f50c06d4f60f29129dc1e5abf17d21f63107ca69efa6"
+  },
+  {
+   "path": "data/t28/tide/1516.json",
+   "bytes": 7110,
+   "sha256": "32659aacc6ec4eb62ec219376365add2b02923d4926be8f26d993f89e8425aeb"
+  },
+  {
+   "path": "data/t28/tide/1566.json",
+   "bytes": 7100,
+   "sha256": "497397c4ba53dd2fdebde1bbc9d6f2fc78409ae90b09cb74f27fd69cd5ce02ec"
+  },
+  {
+   "path": "data/t28/tide/1586.json",
+   "bytes": 7090,
+   "sha256": "901106158f7bd03cd353edd3ea24329caad63af377ead4e391a04449dd645cac"
+  },
+  {
+   "path": "data/t28/tide/1596.json",
+   "bytes": 6970,
+   "sha256": "f4d5f17ead150d5b17ff0aa9e315286d49bc7960ebbea606d11a583c2283ad3d"
+  },
+  {
+   "path": "data/t28/tide/1676.json",
+   "bytes": 7110,
+   "sha256": "0100031b00859edc2d3ba18f99f3aee26f1c40f72ea2dfa324bdc50d9497d2d0"
+  },
+  {
+   "path": "data/t28/tide/1786.json",
+   "bytes": 6270,
+   "sha256": "84edb068179251aedfe01bdf11f6822005abdde2e7d2be59718c8c9f8ec1835e"
+  },
+  {
+   "path": "data/t28/tide/1826.json",
+   "bytes": 6520,
+   "sha256": "8e8f054ebea295e6a2d1f9b0bc5269c158f935a4547a3c32d27e63ed71bd04e6"
+  },
+  {
+   "path": "data/t28/tide/4A.json",
+   "bytes": 7088,
+   "sha256": "50bc0b064704a27cdd6cdda851b4bd245279a63072a3eb63e88c9bd967574cde"
+  },
+  {
+   "path": "data/t28/tide/H0100.json",
+   "bytes": 7106,
+   "sha256": "e2817a1140c59176745b23995a1076849b48f11cbcf8634d3f6a302ef836aae8"
+  },
+  {
+   "path": "data/t29/points.json",
+   "bytes": 31752,
+   "sha256": "980489a99c58774c6234a799d7af0e1c9991455535a46f4bf0814ef53fb9bde9"
+  },
+  {
+   "path": "data/t31/island.json",
+   "bytes": 116422,
+   "sha256": "42c3fa238ead27b3996adcf95f6b81fd10a499693c5743d3db9078766254513d"
+  },
+  {
+   "path": "data/t31/南投縣.json",
+   "bytes": 19203,
+   "sha256": "e18d4c376fb329d6aca7115a3800fe2c4eec22c02fa5038137f365b018a71abd"
+  },
+  {
+   "path": "data/t31/嘉義市.json",
+   "bytes": 4084,
+   "sha256": "3b42a9ba127ec1305b71b2ca00d1626142df56e6f80691d497094c30c572cb43"
+  },
+  {
+   "path": "data/t31/嘉義縣.json",
+   "bytes": 18853,
+   "sha256": "b8f6a14083ccb61d4127a58e2e61406df5531dd6f45c0ea96387f8746942bbd5"
+  },
+  {
+   "path": "data/t31/基隆市.json",
+   "bytes": 6896,
+   "sha256": "17597f59cdcaa62f41cf2330dff7d6b90f26a501e7089c0466b3b81649a28336"
+  },
+  {
+   "path": "data/t31/宜蘭縣.json",
+   "bytes": 10425,
+   "sha256": "2a2aafda89b5a5571beaa865af7c76e24e4eadd2f19c327996e334beb42f30e7"
+  },
+  {
+   "path": "data/t31/屏東縣.json",
+   "bytes": 24440,
+   "sha256": "a99e495d3bb0bcfb9fb7f48e17a40c6e7be94f9a65526cd21611e6d6841de7a4"
+  },
+  {
+   "path": "data/t31/彰化縣.json",
+   "bytes": 19014,
+   "sha256": "d9a6a31f6075175e81f935f5d94c039f6411c3d8b94bbd352edbd578dbaa0916"
+  },
+  {
+   "path": "data/t31/新北市.json",
+   "bytes": 40795,
+   "sha256": "49cecf3df7cccfadc90de264c5dd64a3aaff6b5764bbbb5bc793870b1b96c5e3"
+  },
+  {
+   "path": "data/t31/新竹市.json",
+   "bytes": 4021,
+   "sha256": "f0b6f7afc1bd439a9880421939df7fc4afed8fa5c80785354bcdb5ce513cd934"
+  },
+  {
+   "path": "data/t31/新竹縣.json",
+   "bytes": 16095,
+   "sha256": "bdd15edd04a50854b4a61f0eed85451dacd0e3a8e59eb73f23da22debaa10cff"
+  },
+  {
+   "path": "data/t31/桃園市.json",
+   "bytes": 29517,
+   "sha256": "c6d5780441f53169d94646f07602123c3dcb8e3209ed3c4ab149e3141a2352aa"
+  },
+  {
+   "path": "data/t31/臺中市.json",
+   "bytes": 27429,
+   "sha256": "65bc7dfd04beebdf67d578ef7ffaf72ae60a22a615ba2bb8652f0f2e4c121234"
+  },
+  {
+   "path": "data/t31/臺北市.json",
+   "bytes": 14437,
+   "sha256": "418a80d0ce89ca58d6b534c62e9157c810cb225defa5472185dc3757f38c9e29"
+  },
+  {
+   "path": "data/t31/臺南市.json",
+   "bytes": 29822,
+   "sha256": "3932c6b4bd4879533e8635c157c7c5e98e9382b4eecd607dc0242ceaa265223b"
+  },
+  {
+   "path": "data/t31/臺東縣.json",
+   "bytes": 7795,
+   "sha256": "ec1e35ef68d87b340c989cb54178d577b7a572e580a54d3c856d3171e7ae8e20"
+  },
+  {
+   "path": "data/t31/花蓮縣.json",
+   "bytes": 16439,
+   "sha256": "22966693c352941cf355c682f0355cb9b6ec6d92137255530c31e923c0499883"
+  },
+  {
+   "path": "data/t31/苗栗縣.json",
+   "bytes": 19160,
+   "sha256": "f5e6a8014706295567a0063468efb032e21fa296049f3dbd7a09cc6f49bc5d70"
+  },
+  {
+   "path": "data/t31/雲林縣.json",
+   "bytes": 16025,
+   "sha256": "d5c77e94e46936a8cce93ba88fd0986c7e8acfbb67a5eeae43eccc6429d3879f"
+  },
+  {
+   "path": "data/t31/高雄市.json",
+   "bytes": 23813,
+   "sha256": "ffed330bf2b13f9f6587829c9c42ca404e249e92f69e657db8da703587215f47"
+  },
+  {
+   "path": "data/t32/water.json",
+   "bytes": 104922,
+   "sha256": "97082319efc9766866246a0e910e1a63ff1eef5e7fc928c24efe4922f201849f"
+  },
+  {
+   "path": "data/t33/tt.json",
+   "bytes": 479573,
+   "sha256": "0ab868efa83aec9a676ce317673eb7c1c084cc8e3e21dee1324ae20ac504f012"
+  },
+  {
+   "path": "data/t34a/rain_normals.json",
+   "bytes": 9842,
+   "sha256": "f0e15faaf54a08ab81ffe067d4322ace68ef49ab96642765f2f203c1d2f9e4ec"
+  },
+  {
+   "path": "data/terrain_200m.b64.txt",
+   "bytes": 5187729,
+   "sha256": "81e247669c367775124960046e984eb99a4a3bd10b50aca1f0c65cdd2fbe942e"
+  },
+  {
+   "path": "data/terrain_200m.json",
+   "bytes": 1418,
+   "sha256": "05d285936a2ecbbcf198594c1f502e39b5d74b6ffe3badfe40dcc2915ccc7858"
+  },
+  {
+   "path": "data/terrain_400m.b64.txt",
+   "bytes": 1297613,
+   "sha256": "a2b1222052e2beec3a9619a9baaf3caaf1861ef87405af8282a5fabda15310dd"
+  },
+  {
+   "path": "data/terrain_400m.json",
+   "bytes": 1416,
+   "sha256": "b6ec03caa8d657c5aa8148f7ee7ed04c80dd173005b1a45d0af98eb2fb800b0f"
+  },
+  {
+   "path": "data/terrain_800m.b64.txt",
+   "bytes": 325041,
+   "sha256": "7f3a76a7cde42f639df8b9690cde028137fdb9c3b69e92edb149bbbf1697c864"
+  },
+  {
+   "path": "data/terrain_800m.json",
+   "bytes": 1415,
+   "sha256": "7d94810e7d380d7e64a71f85e74d7bb4516d02f15ba413b246ad52b60fd5948c"
+  },
+  {
+   "path": "data/terrain_patch.json",
+   "bytes": 1474,
+   "sha256": "2011e2cbbc65a9c46a453e4372b2f42c8a40d424f965723e101c1717a5714b29"
+  },
+  {
+   "path": "index.html",
+   "bytes": 1132664,
+   "sha256": "6214e1dff73a0e8f1a08bd02ba0c73524cbe2aafacae651f7cfe3c41def6edfc"
+  }
+ ],
+ "total_bytes": 36776652
+}
